@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+collector/keys.env
+data/*.tmp

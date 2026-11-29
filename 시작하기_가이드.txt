@@ -13,7 +13,7 @@
    [수집기 collect.py]  ← GitHub 서버에서 30분마다 자동 실행
                        │  (내 컴퓨터가 꺼져 있어도 돎)
                        ▼
-   [data/data.js 자료 파일]  ← 중복 정리, 60일 보관
+   [data/data.js 자료 파일]  ← 중복 정리, 180일 보관
                        │
                        ▼
    [내 Meme Pulse 사이트  https://내아이디.github.io/meme-pulse/]

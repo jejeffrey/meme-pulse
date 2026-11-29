@@ -244,7 +244,7 @@ textarea{width:100%;min-height:110px;background:var(--surface);border:1px solid 
       <select id="rangeSel">
         <option value="1">최근 24시간</option><option value="3">3일</option>
         <option value="7" selected>7일</option><option value="14">14일</option>
-        <option value="30">30일</option><option value="60">60일</option>
+        <option value="30">30일</option><option value="60">60일</option><option value="90">90일</option><option value="180">180일</option>
       </select>
       <button class="btn" id="refreshBtn" title="수집 자료를 지금 다시 읽습니다">지금 새로고침</button>
     </div>
@@ -650,7 +650,7 @@ const FLOW_HTML = `<div class="flow">
     <div class="farrow">인증키로 접속</div>
     <div class="fbox main"><b>수집기</b><span>GitHub 서버에서 10분 칸마다 실행. 자료원마다 정해진 시간표(도시데이터 10분, 대기질 1시간 …)를 지킵니다.</span></div>
     <div class="farrow">정리·저장</div>
-    <div class="fbox"><b>자료 파일</b><span>중복 정리, 60일 보관</span></div>
+    <div class="fbox"><b>자료 파일</b><span>중복 정리, 180일 보관</span></div>
     <div class="farrow">읽기만 함</div>
     <div class="fbox"><b>내 Meme Pulse 사이트</b><span>github.io 주소, 열어 두면 5분마다 반영</span></div>
   </div>
